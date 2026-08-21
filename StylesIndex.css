@@ -1,0 +1,82 @@
+body {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    background-image: url(JagBackG.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+#Clock {
+    font-size: 100px;
+    color: #ffffff;
+}
+
+#Clock:hover {
+    color: #ff0000
+}
+
+.whiteText2Red {
+    color: #ffffff;
+    width: fit-content;
+}
+
+.whiteText2Red:hover {
+    color: #ff0000;
+}
+
+h1 a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+h1 a:hover {
+    color: #ff0000;
+    text-decoration: underline;
+}
+
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(BlueJagPrint.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transition: opacity 0.8s ease;
+}
+
+.welcomeContent {
+    text-align: center;
+    color: white;
+}
+
+#entryButton {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-family:'Times New Roman', Times, serif;
+    cursor: pointer;
+    background-color:#cf0000;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    transition: transform 0.2s;
+}
+
+#entryButton:hover {
+    transform: scale(1.1);
+    background-color: #840000;
+}
+
+#firstMessage {
+    padding-left: 34%;
+    padding-right: 34%;
+}

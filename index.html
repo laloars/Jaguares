@@ -5,22 +5,29 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Jaguares</title>
         <link rel="icon" type="image/jpg" href="RedJ.jpg">
-        <link rel="stylesheet" type="text/css" href="Styles.css">
+        <link rel="stylesheet" type="text/css" href="StylesIndex.css">
     </head>
     <body>
+        <div id="overlay">
+            <div class="welcomeContent">
+                <h1>Quick Notice</h1>
+                <p id="firstMessage">Congratulations, you've just found the coolest place on the internet, remember to interact with the page for cool easter eggs, blah blah blah some legal stuff here, blah blah blah click "Index" to discover more, blah blah blah insert credits here.</p>
+                <button id="entryButton">Continue</button>
+            </div>
+        </div>
         <header>
-                <div id="Title">
-                    <h1>Jaguares</h1>
-                </div>
+            <h1><a href="Directory.html" id="Indice">Jaguares - Index</a></h1>
+            <audio id="jagRoar" src="jagRoar.mp3" preload="auto"></audio>
         </header>
         <nav></nav>
         <main>
-            <div id="Clock">00:00:00</div>
-            <p>How much time do you have left before your day ends?</p>
+            <div id="Clock" class="whiteText2Red">00:00:00</div>
+            <p class="whiteText2Red">How much time do you have left before your day ends?</p>
         </main>
         <footer>
-            <p>© 2026 Jaguares. All rights reserved.</p>
+            <p class="whiteText2Red">© 2026 Jaguares. All rights reserved.</p>
         </footer>
         <script src="Clock.js"></script>
+        <script src="Sounds.js"></script>
     </body>
 </html>

@@ -1,0 +1,15 @@
+body {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+.whiteText2Blue {
+    color: #ffffff;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.whiteText2Blue:hover {
+    color: #0000ff;
+    text-decoration: underline;
+}
